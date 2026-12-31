@@ -1,10 +1,11 @@
 # DuckDB Dash Docset
 
-Generate a [Dash](https://kapeli.com/dash)-compatible docset from the [DuckDB](https://duckdb.org) documentation.
+Generate a [Dash](https://kapeli.com/dash)-compatible docset for DuckDB 2.0.1 from the official [DuckDB 2.0 documentation](https://duckdb.org/docs/2.0/).
 
 ## Prerequisites
 
-- Node.js
+- Node.js 24 LTS
+- Git
 
 ## Setup
 
@@ -33,7 +34,8 @@ npm run install-docset
 
 ## What's included
 
-- All pages from the DuckDB stable documentation
+- DuckDB 2.0 documentation, including SQL, clients, extensions, and how-to guides
+- An offline installation summary with a link to DuckDB's interactive platform and client picker
 - Syntax-highlighted code blocks
 - Railroad diagrams on statement pages
 - Callout boxes (Note, Warning, Tip, Best Practice, Deprecated)
