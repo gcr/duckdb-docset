@@ -8,15 +8,14 @@ const markdownIt = require("markdown-it");
 const markdownItAnchor = require("markdown-it-anchor");
 const Database = require("better-sqlite3");
 const hljs = require("highlight.js");
+const { release: RELEASE, docsVersion: DOCS_VERSION } = require("./docs-source.json");
 
 // Paths
 const WEB_ROOT = path.join(__dirname, "duckdb-web");
-const DOCS_VERSION = "2.0";
-const RELEASE = "2.0.1";
 const DOCS_PATH = `/docs/${DOCS_VERSION}/`;
 const SITE = "https://duckdb.org";
 const DOCS_ROOT = path.join(WEB_ROOT, DOCS_PATH.slice(1));
-const MENU_FILE = path.join(WEB_ROOT, "_data", "menu_docs_20.json");
+const MENU_FILE = path.join(WEB_ROOT, "_data", `menu_docs_${DOCS_VERSION.replace(".", "")}.json`);
 const RAILROAD_ROOT = path.join(WEB_ROOT, "js", DOCS_VERSION);
 const DOCSET = path.join(__dirname, "DuckDB.docset");
 const CONTENTS = path.join(DOCSET, "Contents");
